@@ -1,0 +1,23 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# dbt
+dbt_project/target/
+dbt_project/logs/
+dbt_project/dbt_packages/
+
+# Airflow
+airflow/logs/
+airflow/airflow.db/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store

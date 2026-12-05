@@ -1,0 +1,11 @@
+# Data ingestion
+dlt[snowflake,postgres]
+
+# Data transformation
+dbt-snowflake
+
+# Environment configuration
+python-dotenv
+
+# Data validation and testing
+pytest
