@@ -1,0 +1,4 @@
+[sources.sql_database]
+schema = "public"
+backend = "pyarrow" # Streams data as Parquet for fast Snowflake COPY INTO
+chunk_size = 5000   # Rows fetched per batch to keep memory low

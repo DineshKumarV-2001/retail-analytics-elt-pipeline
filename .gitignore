@@ -2,6 +2,8 @@
 .env
 .env.*
 !.env.example
+.dlt/secrets.toml
+
 
 # Python
 venv/
@@ -21,3 +23,6 @@ airflow/airflow.db/
 .vscode/
 .idea/
 .DS_Store
+
+# Logs
+/logs

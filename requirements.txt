@@ -1,5 +1,5 @@
 # Data ingestion
-dlt[snowflake,postgres]
+dlt[snowflake,postgres,sql_database]
 
 # Data transformation
 dbt-snowflake
@@ -9,3 +9,5 @@ python-dotenv
 
 # Data validation and testing
 pytest
+
+psycopg[binary]
