@@ -1,0 +1,14 @@
+
+version: 2
+
+sources:
+  - name: raw
+    database: RETAIL_ANALYTICS
+    schema: RAW
+
+    tables:
+      - name: customers
+      - name: products
+      - name: orders
+      - name: order_items
+      - name: payments

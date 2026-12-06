@@ -1,0 +1,41 @@
+
+
+
+!q
+
+
+
+ac
+version: 2
+
+sources:
+  - name: raw
+    database: RETAIL_ANALYTICS
+    schema: RAW
+    description: Raw transactional tables ingested incrementally from PostgreSQL via dlt.
+    tables:
+      - name: customers
+        description: Raw customer master records.
+        columns:
+          - name: customer_id
+            tests: [unique, not_null]
+      - name: orders
+        description: Raw e-commerce order headers.
+        columns:
+          - name: order_id
+            tests: [unique, not_null]
+      - name: order_items
+        description: Line-level items within each order.
+        columns:
+          - name: order_item_id
+            tests: [unique, not_null]
+      - name: products
+        description: Product catalog and pricing.
+        columns:
+          - name: product_id
+            tests: [unique, not_null]
+      - name: payments
+        description: Payment transactions linked to orders.
+        columns:
+          - name: payment_id
+            tests: [unique, not_null]

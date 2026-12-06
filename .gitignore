@@ -15,9 +15,14 @@ dbt_project/target/
 dbt_project/logs/
 dbt_project/dbt_packages/
 
-# Airflow
+# Airflow runtime files
 airflow/logs/
-airflow/airflow.db/
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/webserver_config.py
+airflow/*.json
+airflow/*.pid
+
 
 # IDE and OS
 .vscode/
@@ -26,3 +31,9 @@ airflow/airflow.db/
 
 # Logs
 /logs
+
+# dbt
+dbt_project/target/
+dbt_project/logs/
+dbt_project/dbt_packages/
+dbt_project/profiles.yml
